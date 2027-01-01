@@ -1,2 +1,5 @@
 # SIDDHI-BHOG-AATA
 5 kg 190
+10kg 370
+20kg 720
+26kg 910
